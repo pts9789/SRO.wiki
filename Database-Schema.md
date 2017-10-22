@@ -46,8 +46,7 @@
 | `score`           | integer   | not null                  |
 | `show_id `        | integer   | not null, foreign key     |             
 
-## User Shows To See (join table)
-
+## User Shows To See 
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null                  |
