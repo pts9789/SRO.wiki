@@ -30,9 +30,9 @@
 | `id`              | integer   | not null                  |
 | `author_name`     | string    | not null                  |
 | `publication`     | string    | not null                  |
-| `title`           | string    | not null                  |
 | `body`            | text      | not null                  |
 | `score`           | integer   | not null                  |
+| `link_to_full_review`           | string    | not null                  |
 | `show_id `        | integer   | not null, foreign key     |
 
 ## User Review
@@ -41,9 +41,9 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null                  |
 | `author_name`     | string    | not null                  |
-| `title`           | string    | not null                  |
+| `author_id `      | integer   | not null, foreign key   | 
 | `body`            | text      | not null                  |
-| `score`           | integer   | not null                  |
+| `score`           | integer   | not null                  | 
 | `show_id `        | integer   | not null, foreign key     |             
 
 ## User Shows To See 
