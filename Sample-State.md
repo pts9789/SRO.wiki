@@ -123,11 +123,6 @@
     }
   },
 
-  ui: {
-    // I know I'm going to need something here for my search bar
-    // but I don't know what
-  },
-
   errors: {
     login: ["Incorrect username/password combination"],
     review: ["Body cannot be blank"]
