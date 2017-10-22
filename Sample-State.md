@@ -46,16 +46,19 @@
       4: {
         id: 4,
         username: "karatekid",
+        shows_to_see: [46, 102, 99],
       }
 
       5: {
         id: 5,
         username: "IloveTHEATER",
+        shows_to_see: [33, 81],
       },
 
       6: {
         id: 6,
         username: "dramageek",
+        shows_to_see: [31, 107, 100],
       },
     },
 
