@@ -13,6 +13,12 @@
       + `Session Buttons Container`
       + `Session Buttons`
         + State: `session`
+  + `Show Seach`
+    + `Components`
+      + `ShowSearchIndexContainer`
+      + `ShowSearchIndex`
+        + Route: `/#/`
+        + State: to be made with separate ajax request
 
 ## MainPage
 ### HomePage
@@ -72,5 +78,5 @@
 ### Session
   + `Session`
     + `SessionFormContainer & SessionForm`
-      + Route: `/#/shows/:showId/user_reviews`
-      + State: `user_reviews[:showId]`
+      + Route: `/#/signin` and `/#/signup`
+      + State: `errors`
