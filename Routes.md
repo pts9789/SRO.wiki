@@ -4,7 +4,7 @@
   + ` / ` ---> main page
   + ` /plays ` ---> plays page
   + ` /musicals ` ---> musicals page
-  + ` /show/:showId ` ---> main page
+  + ` /show/:showId ` ---> shows page
   + ` /show/:showId/critic_reviews ` ---> Index of critic_reviews for show
   + ` /show/:showId/user_reviews ` ---> Index of users_reviews for show
 
