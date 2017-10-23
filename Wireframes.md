@@ -15,5 +15,15 @@
 
 ---
 
+## Show Show Page
+![show](https://github.com/pts9789/SRO/blob/master/Show_Page_Diagram.png)
+
+---
+
+## Review Form Modal
+![review_form](https://github.com/pts9789/SRO/blob/master/Review_Form_Diagram.png)
+
+---
+
 ## Search Shows Modal
 ![search](https://github.com/pts9789/SRO/blob/master/Search%20Diagram.png)
