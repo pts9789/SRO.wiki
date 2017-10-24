@@ -4,7 +4,7 @@
 {
   entities: {
 
-    show: {
+    shows: {
 
       1: {
         id: 1,
@@ -62,7 +62,7 @@
       },
     },
 
-    critic_review: {
+    critic_reviews: {
 
       7: {
         id: 7,
@@ -95,7 +95,7 @@
       }
     },
 
-    user_review: {
+    user_reviews: {
 
       10: {
         id: 10,
