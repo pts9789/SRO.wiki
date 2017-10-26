@@ -127,6 +127,10 @@
     login: ["Incorrect username/password combination"],
     review: ["Body cannot be blank"]
   },
+
+  ui: {
+    modal: null  
+  },
   
   session: {
     current_user{
