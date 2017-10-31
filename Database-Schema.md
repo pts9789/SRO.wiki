@@ -23,28 +23,19 @@
 | `critic_consensus`| text      |                           |
 | `img_url`         | string    | not null                  | 
 
-## Critic Review
+## Review
 
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null                  |
+| `type `           | string    | not null                  |   
 | `author_name`     | string    | not null                  |
-| `publication`     | string    | not null                  |
 | `body`            | text      | not null                  |
 | `score`           | integer   | not null                  |
-| `link_to_full_review`           | string    | not null                  |
 | `show_id `        | integer   | not null, foreign key     |
-
-## User Review
-
-| column name       | data type | details                   |
-|:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null                  |
-| `author_name`     | string    | not null                  |
-| `author_id `      | integer   | not null, foreign key   | 
-| `body`            | text      | not null                  |
-| `score`           | integer   | not null                  | 
-| `show_id `        | integer   | not null, foreign key     |             
+| `author_id `      | integer   |                           |   
+| `publication`     | string    |                           |
+| `link_to_review`  | string    |                           |          
 
 ## User Shows To See 
 | column name       | data type | details                   |
