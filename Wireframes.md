@@ -20,10 +20,5 @@
 
 ---
 
-## Review Form Modal
-![review_form](https://github.com/pts9789/SRO/blob/master/docs/Review_Form_Diagram.png)
-
----
-
 ## Search Shows Dropdown
 ![search](https://github.com/pts9789/SRO/blob/master/docs/Search%20Diagram.png)
